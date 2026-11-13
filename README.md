@@ -45,11 +45,23 @@ Keeping critical infrastructure running so others can focus on the real emergenc
 
 ---
 
-### 🧪 Hobby Projects
+### 🚀 Projects
 
-- ♟️ **chess-analysis** — PGN game analysis & statistics tool
-- 🗂️ **deduplicator** — File deduplication across NAS and storage systems
-- 🌐 **family-site** — Personal family website
+**Open source**
+
+- 🏙️ **[web.bornheim](https://github.com/nixblick/web.bornheim)** — open-world browser game: all of Frankfurt built from real OpenStreetMap and terrain data (three.js). [Play it](https://nixblick.github.io/web.bornheim/)
+- 👨‍👩‍👧 **[plan4ju](https://github.com/nixblick/plan4ju)** — family planning app (tasks, routines, birthdays, meals, shopping, wishlists, map), mobile first. Just started.
+- 📻 **[daw.woa](https://github.com/nixblick/daw.woa)** — WOA „Wir on Air": radio studio, DJ desk and DAW in one app (Rust, Linux & Windows, Shoutcast stream, AI via MCP). [wir-on-air.de](https://wir-on-air.de)
+
+**Live**
+
+- ♟️ [bretteins](https://bretteins.de) — chess database & analysis for Windows and Linux (Stockfish, repertoire training, distributed analysis across your own devices)
+- 🖼️ [Main BilderSchatz](https://mainbilderschatz.de) — sorts your photos by date and faces, locally on your PC: no upload, no account, no cloud
+- 🗺️ [GeoLage](https://geolage.de) — GDPR-compliant forms & surveys with live results map, plus a public water-level API (OGC API Features)
+- 🌳 [vokabaum](https://vokabaum.hinjas.de) — ad-free language learning app for kids (English, French)
+- 🦉 [frischlufteulen.de](https://frischlufteulen.de) — small anonymous running/cycling community with Garmin sync
+- 🤖 [creaVisions](https://creavisions.de) — one human leading a team of AI agents: web development, automation, Linux administration
+- 🧠 [GudeAI](https://gudeai.de) — building AI teams that actually work; what I advise on, I run myself
 
 ---
 
