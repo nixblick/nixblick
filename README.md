@@ -78,3 +78,5 @@ Keeping critical infrastructure running so others can focus on the real emergenc
 ### 📫 Reach me
 
 [![GitHub](https://img.shields.io/badge/-nixblick-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nixblick)
+
+<img src="https://static.nixblick.de/analytics/collect.php?s=github.com&p=%2Fnixblick" width="1" height="1" alt="">
