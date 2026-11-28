@@ -52,6 +52,7 @@ Keeping critical infrastructure running so others can focus on the real emergenc
 - 🏙️ **[web.bornheim](https://github.com/nixblick/web.bornheim)** — open-world browser game: all of Frankfurt built from real OpenStreetMap and terrain data (three.js). [Play it](https://nixblick.github.io/web.bornheim/)
 - 👨‍👩‍👧 **[plan4ju](https://github.com/nixblick/plan4ju)** — family planning app (tasks, routines, birthdays, meals, shopping, wishlists, map), mobile first. Just started.
 - 📻 **[daw.woa](https://github.com/nixblick/daw.woa)** — WOA „Wir on Air": radio studio, DJ desk and DAW in one app (Rust, Linux & Windows, Shoutcast stream, AI via MCP). [wir-on-air.de](https://wir-on-air.de)
+- 🎙️ **[nix.dictate](https://github.com/nixblick/nix.dictate)** — voice dictation into any window: offline German speech recognition (Parakeet), your own word list for names and jargon, every take kept as MP3, interviews to text with timestamps. Continues [winidi/dictate](https://github.com/winidi/dictate) (MIT).
 
 **Live**
 
